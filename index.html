@@ -20,6 +20,7 @@
     --shadow: rgba(28,27,25,0.14);
     --radius: 2px;
   }
+  
   html.dark{
     --bg: #17161B;
     --bg-raised: #1F1E24;
@@ -63,7 +64,7 @@
   }
   .brand{
     display:flex; align-items:baseline; gap:10px;
-    font-family:'Fraunces', serif; font-weight:700; font-size:1.35rem;
+    font-family:'Fraunces', serif; font-weight:700; font-size:1.75rem; background-color: #17161B; color:#ECE7DC; border: none; cursor: pointer;
     letter-spacing:-0.01em;
   }
   .brand .roll{
@@ -529,7 +530,7 @@
 
 <header class="top">
   <div class="top-inner">
-    <a href="https://yogesh-bbs.github.io/Yogesh-bbs/" class="brand">Welcome to my page!</a>
+    <a class="brand" href="https://yogesh-bbs.github.io/Yogesh-bbs/" >Welcome to my page!</a>
     <button class="toggle-btn" id="themeToggle" aria-pressed="false" aria-label="Toggle dark mode">
       <svg class="icon-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>
       <svg class="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/></svg>
