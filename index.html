@@ -20,6 +20,7 @@
     --shadow: rgba(28,27,25,0.14);
     --radius: 2px;
   }
+  
   html.dark{
     --bg: #17161B;
     --bg-raised: #1F1E24;
@@ -63,7 +64,7 @@
   }
   .brand{
     display:flex; align-items:baseline; gap:10px;
-    font-family:'Fraunces', serif; font-weight:700; font-size:1.35rem;
+    font-family:'Fraunces', serif; font-weight:700; font-size:1.75rem; background-color: #17161B; color:#ECE7DC; border: none; cursor: pointer;
     letter-spacing:-0.01em;
   }
   .brand .roll{
@@ -529,7 +530,7 @@
 
 <header class="top">
   <div class="top-inner">
-    <div class="brand">Welcome to my page</div>
+    <a class="brand" href="https://yogesh-bbs.github.io/Yogesh-bbs/" >Welcome to my page!</a>
     <button class="toggle-btn" id="themeToggle" aria-pressed="false" aria-label="Toggle dark mode">
       <svg class="icon-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>
       <svg class="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/></svg>
@@ -539,8 +540,8 @@
 
 <section class="hero">
   <div class="wrap">
-    <h1>Simply an online catalog of <em>stuff I like :)</em></h1>
-    <p>A running log of plants, animals, and the places I've visited or stopped to ponder and absorb. Alongside the university years, films, songs, and video games that shaped these good years of my life.</p>
+    <h1>Simply an online catalog of <em>stuff related to me :)</em></h1>
+    <p>A log of plants, animals, and the places I've visited or stopped to ponder or absorb. Alongside the university years, films, music, and video games that shaped these good n crucial years of my life.</p>
   </div>
 </section>
 
@@ -590,7 +591,7 @@
 </section>
 
 <footer>
-  <div class="wrap">Static site hosted and updated via GitHub pages</div>
+  <div class="wrap">Static site hosted and updated via GitHub pages.</div>
 </footer>
 
 <script>
@@ -601,7 +602,7 @@
   // not yet uploaded, the card falls back to the colors[] gradient instead
   // of showing a broken image icon.
   const photos = [
-    { id:1, title:"Reminiscence", location:"Main road of GJUST that forms branches, Hisar", description:"Why would a man see only his past when he looks forward, his one true achievement, his one good thing that makes him say 'Not yet', that thing, that achievement, keeps him alive and motivated in his seemingly B&W/colorless world.", tags:["People"], colors:["#3b3f45","#12130f"], image:"images/reminiscence.jpg", fullRes:"https://drive.google.com/file/d/1e-4qcHWpqflLhWG1gWF6MmxE857mcTbn/view?usp=sharing" },
+    { id:1, title:"Reminiscence", location:"Main road of GJUST that forms multiple branches, Hisar", description:"Why would a man see only his past when he looks forward, his one true achievement, his one good thing that makes him say 'Not yet', perhaps that thing, that achievement, keeps him motivated and hopeful in his seemingly B&W/colorless world.", tags:["People"], colors:["#3b3f45","#12130f"], image:"images/reminiscence.jpg", fullRes:"https://drive.google.com/file/d/1e-4qcHWpqflLhWG1gWF6MmxE857mcTbn/view?usp=sharing" },
   ];
 
   const entries = [
